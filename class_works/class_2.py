@@ -1,15 +1,7 @@
+from class_works.class_1 import Car
+
 #наследование
 #родительский класс, суперкласс, предок
-class Car:
-      def __init__(self, marka, color):
-          self.marka = marka
-          self.color = color
-
-      def drive_to(self, destination):
-         print(f"car {self.marka} driving to {destination}")
-
-      def change_color(self, new_color):
-          print(f"car {self.marka} changed color to {new_color}")
 
 #дочерние классы, потомки, подклассы
 class ElectroCar(Car):
